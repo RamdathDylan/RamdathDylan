@@ -1,16 +1,41 @@
-## Hi there 👋
+# Dylan Ramdath
 
-<!--
-**RamdathDylan/RamdathDylan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Triple Major Student @ RIT · Software Engineering · Economics · Data Science**  
 
-Here are some ideas to get you started:
+Currently in my second year.  
+Based in the United States.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build systems at the intersection of engineering, data, and markets.  
+My work focuses on scalable backend architecture, applied machine learning, and quantitative modeling. I’m particularly interested in AI-driven financial systems and intelligent infrastructure.
+
+---
+
+## Focus
+
+- Artificial Intelligence & Machine Learning  
+- Financial Modeling & Econometrics  
+- Scalable Backend Systems  
+- Algorithms & System Design  
+
+---
+
+## Skills
+
+**Languages**  
+Python · Java · C++ · JavaScript · SQL  
+
+**Tools & Platforms**  
+PostgreSQL · Slack · Trello · Draw.io · Pandas · NumPy · Scikit-learn · Time Series Analysis · Optimization  
+
+---
+
+## Currently
+
+Building AI and data-driven systems with an emphasis on performance, clarity, and maintainability.  
+
+---
+
+## Contact
+
+- Email: [ramdathdylan@gmail.com](mailto:ramdathdylan@gmail.com)  
+- LinkedIn: [www.linkedin.com/in/dylanramdath](https://www.linkedin.com/in/dylanramdath)
