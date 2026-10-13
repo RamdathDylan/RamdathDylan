@@ -2,7 +2,6 @@
 
 **Triple Major Student @ RIT · Software Engineering · Economics · Data Science**  
 
-Currently in my second year.  
 Based in the United States.  
 
 I build systems at the intersection of engineering, data, and markets.  
@@ -26,12 +25,6 @@ Python · Java · C++ · JavaScript · SQL
 
 **Tools & Platforms**  
 PostgreSQL · Slack · Trello · Draw.io · Pandas · NumPy · Scikit-learn · Time Series Analysis · Optimization  
-
----
-
-## Currently
-
-Building AI and data-driven systems with an emphasis on performance, clarity, and maintainability.  
 
 ---
 
