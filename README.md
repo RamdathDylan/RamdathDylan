@@ -21,10 +21,13 @@ My work focuses on scalable backend architecture, applied machine learning, and 
 ## Skills
 
 **Languages**  
-Python · Java · C++ · JavaScript · SQL  
+Python · Java · C++ · JavaScript · TypeScript · SQL  
+
+**Frameworks**  
+Spring Boot · Spring Security · Angular · React · Node.js · Express · Flask  
 
 **Tools & Platforms**  
-PostgreSQL · Slack · Trello · Draw.io · Pandas · NumPy · Scikit-learn · Time Series Analysis · Optimization  
+PostgreSQL · Docker · GitHub Actions · Flyway · JUnit · Mockito · Slack · Trello · Draw.io · Lucid · Jira · Pandas · NumPy · Scikit-learn 
 
 ---
 
